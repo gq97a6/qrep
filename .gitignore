@@ -1,0 +1,6 @@
+qrep
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store

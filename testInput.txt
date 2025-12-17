@@ -1,0 +1,10 @@
+red
+apple
+blue
+elephant
+green
+house
+yellow
+computer
+violet
+sunset
